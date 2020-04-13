@@ -1,3 +1,3 @@
 Welcome to the xplanemp2 wiki!
 
-* EfficientBulkUpdating
+* [[Efficient Bulk Updating]]
